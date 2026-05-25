@@ -1,0 +1,12 @@
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\bin\x64\Debug\IV.Procedimiento_20003669.exe.config
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\bin\x64\Debug\IV.Procedimiento_20003669.exe
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\bin\x64\Debug\IV.Procedimiento_20003669.pdb
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.csproj.AssemblyReference.cache
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.FormMenu.resources
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.FormClientes.resources
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.FormPedidos.resources
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.FormLibros.resources
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.csproj.GenerateResource.cache
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.csproj.CoreCompileInputs.cache
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.exe
+C:\Users\guioj\Downloads\IV.Procedimiento_20003669\IV.Procedimiento_20003669\obj\x64\Debug\IV.Procedimiento_20003669.pdb
